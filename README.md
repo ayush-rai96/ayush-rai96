@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Ayush 👋
 
-<!--
-**ayush-rai96/ayush-rai96** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### B.Tech Computer Science Student | Aspiring Open Source Contributor
 
-Here are some ideas to get you started:
+I'm a Computer Science student interested in building practical software and contributing to open-source projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Technical Skills
+
+- **Languages:** Python, JavaScript
+- **Backend:** FastAPI, REST APIs
+- **Database:** MySQL, SQLAlchemy
+- **Frontend:** HTML, CSS, React
+- **Currently Learning:** Open-source development, Git workflows, Django
+
+### Projects
+
+- **CareerOS:** AI-powered career roadmap generator built with FastAPI, Gemini AI and MySQL.
+- **Currency Converter:** A simple currency conversion project.
+
+### Current Goals
+
+- Contribute to open-source projects.
+- Participate in Google Summer of Code 2027.
+- Improve backend engineering and AI/ML skills.
+
+### Connect
+
+- GitHub: [My GitHub Profile](https://github.com/ayush-rai96)
