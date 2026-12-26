@@ -16,6 +16,7 @@ I'm a Computer Science student interested in building practical software and con
 
 - **CareerOS:** AI-powered career roadmap generator built with FastAPI, Gemini AI and MySQL.
 - **Currency Converter:** A simple currency conversion project.
+- **BHOO-KAVACH:** AI based landslide early prediction system
 
 ### Current Goals
 
